@@ -1,2 +1,2 @@
 ## 最新报告
-- [竞品分析报告 (2027-01-01)](output/latest/competitive_analysis_report.html)
+- [竞品分析报告 (2027-01-02)](output/latest/competitive_analysis_report.html)
